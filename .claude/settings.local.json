@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run build:*)",
+      "Bash(vercel --prod:*)",
+      "Bash(vercel whoami:*)",
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(grep:*)",
+      "Bash(npm install:*)",
+      "Bash(vercel dev)",
+      "Bash(npx tsc:*)",
+      "Bash(lsof:*)",
+      "Bash(pkill:*)",
+      "Bash(xargs kill -9)",
+      "Bash(vercel dev:*)",
+      "Bash(curl:*)",
+      "Bash(vercel env pull:*)",
+      "Bash(GEMINI_API_KEY=AIzaSyA3ILTMF5rzMoYczg999V2ddjkB8dMhO7o vercel dev:*)",
+      "Bash(npm show:*)",
+      "Bash(vercel env add:*)",
+      "Bash(cat:*)",
+      "Bash(vercel ls:*)",
+      "Bash(vercel env ls:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
